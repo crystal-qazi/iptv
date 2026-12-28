@@ -323,3 +323,5 @@ http://cdn25.live247stream.com/steelbirdmusic/tv/playlist.m3u8
 http://cdn31.live247stream.com/jstar/tv/jstar/stream1/chunks.m3u8
 #EXTINF:-1 group-title="India",Channel Y
 http://cdn19.live247stream.com/channely/tv/playlist.m3u8
+#EXTINF:-1 group-title="Pakistan",92 News HD
+http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8
