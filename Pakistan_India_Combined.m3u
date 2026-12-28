@@ -323,3 +323,15 @@ http://cdn25.live247stream.com/steelbirdmusic/tv/playlist.m3u8
 http://cdn31.live247stream.com/jstar/tv/jstar/stream1/chunks.m3u8
 #EXTINF:-1 group-title="India",Channel Y
 http://cdn19.live247stream.com/channely/tv/playlist.m3u8
+#EXTINF:-1 group-title="Pakistan",Geo News
+https://jk3lz82elw79-hls-live.5centscdn.com/GEONEWS/3500ba09d0538297440ca620c9dd46bf.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Pakistan",Geo Tez
+https://jk3lz82elw79-hls-live.5centscdn.com/newgeonews/07811dc6c422334ce36a09ff5cd6fe71.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Pakistan",Geo Kahani
+http://116.90.120.151:8000/play/a023/index.m3u8
+#EXTINF:-1 group-title="Pakistan",Hum News
+http://116.90.120.151:8000/play/a024/index.m3u8
+#EXTINF:-1 group-title="Pakistan",Express Entertainment
+https://ml-pull-dvc-myco.io:2096/EXPRESS_ENTERTAINMENT/index.m3u8
+#EXTINF:-1 group-title="Pakistan",Aaj Entertainment
+https://ml-pull-dvc-myco.io:2096/AAJ_ENTERTAINMENT/index.m3u8
