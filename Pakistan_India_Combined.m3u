@@ -325,3 +325,55 @@ http://cdn31.live247stream.com/jstar/tv/jstar/stream1/chunks.m3u8
 http://cdn19.live247stream.com/channely/tv/playlist.m3u8
 #EXTINF:-1 group-title="Pakistan",PK-92 News HD
 http://92news.vdn.dstreamone.net/92newshd/92hd/playlist.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-7 News
+https://sscsott.com/7news/live/index.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-Aaj Entertainment
+https://ml-pull-dvc-myco.io:2096/AAJ_ENTERTAINMENT/index.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-Aik News (Tamasha)
+https://cdn23lhr.tamashaweb.com:8087/jazzauth/PNN-abr/live/vsat-84H/chunks.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-ARY Musik
+https://arymusik.aryzap.com/3fd38b2c62d0c3bbd74aedabb533c03a/6459fa78/v1/01847ac7a4930b8ed5aa6ed04aba/01847ac8f5f70b8ed5aa6ed04abd/main.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-ARY News (Tamasha)
+https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/live/vsat-arynews-H/chunks_dvr_timeshift-0-3600.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-aurLife HD
+http://124.109.47.101/hls/stream1.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-BS Film
+https://lbgo.bozztv.com/ssh101/ssh101/bsfilm/playlist.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-BS Film (alternate server)
+https://live20.bozztv.com/akamaissh101/ssh101/bsfilm/playlist.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-BSTV
+https://lbgo.bozztv.com/ssh101/ssh101/bstv/playlist.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-City 41
+http://163.61.227.29:8000/play/a02r/index.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-Dunya News (alternate server)
+https://intl.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-Express Entertainment
+https://ml-pull-dvc-myco.io:2096/EXPRESS_ENTERTAINMENT/index.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-Falak TV
+https://falak.rst.ae/index.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-Filmax
+https://s3.ideationtec.live/Filmax/Filmax.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-HarPal Geo
+https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-Hum TV (alternate server)
+https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-Jeremiah TV
+https://x.streamablecloud.com/stream/hls/jeremiahtv/index.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-Jeremiah TV (alternate stream)
+https://x.streamablecloud.com/stream/hls/jeremiahtv/1_2/index.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-KTN News (alternate server)
+https://cdn4.mjunoon.tv:8087/streamtest/151M/chunks.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-Paigham Television
+https://samitaorigin.tangotv.in/PAIGAMTV/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-PK Sports
+https://lbgo.bozztv.com/ssh101/ssh101/pksportshd/playlist.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-Praise TV (alternate server)
+https://pixelsmedia.live/livepraisetv/index.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-PTV Home
+http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62
+#EXTINF:-1 group-title="Pakistan",PK-SAB TV
+https://ml-pull-dvc-myco.io:2096/SAB_ENTERTAINMENT/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-Shine Star TV
+https://f-tx-edge-87.christianworldmedia.com/shinetvpak2/mp4:shinetvpak2/playlist.m3u8
+#EXTINF:-1 group-title="Pakistan",PK-Sky News Urdu
+https://lbgo.bozztv.com/ssh101/ssh101/skynews/playlist.m3u8
